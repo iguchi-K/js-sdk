@@ -47,7 +47,7 @@
     "mkdirp": "^3.0.1",
     "node-rsa": "~1.1.1",
     "stream-buffers": "^3.0.3",
-    "yauzl": "^3.2.0",
+    "yauzl": "^3.2.1",
     "yazl": "^2.5.1"
   },
   "devDependencies": {
@@ -57,7 +57,7 @@
     "@types/stream-buffers": "^3.0.7",
     "@types/yauzl": "^2.10.3",
     "@types/yazl": "^2.4.6",
-    "ajv": "^8.17.1",
+    "ajv": "^8.18.0",
     "array-flatten": "^3.0.0",
     "assert": "^2.1.0",
     "babel-plugin-replace-ts-export-assignment": "^0.0.2",
@@ -67,7 +67,7 @@
     "crypto-browserify": "^3.12.1",
     "cssnano": "^7.0.7",
     "execa": "^5.1.1",
-    "glob": "^10.4.5",
+    "glob": "^12.0.0",
     "globals": "^15.15.0",
     "jest-environment-jsdom": "^29.7.0",
     "normalize.css": "^8.0.1",
@@ -81,9 +81,9 @@
     "setimmediate": "^1.0.5",
     "stream-browserify": "^3.0.0",
     "util": "^0.12.5",
-    "webpack": "^5.98.0",
+    "webpack": "^5.104.1",
     "webpack-cli": "5.1.4",
-    "webpack-dev-server": "^5.2.2"
+    "webpack-dev-server": "^5.2.4"
   },
   "homepage": "https://github.com/kintone/js-sdk/tree/main/packages/plugin-packer",
   "repository": {
